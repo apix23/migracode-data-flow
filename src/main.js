@@ -1,6 +1,8 @@
 import "./style.css";
 
 import "./components/film-card";
+import "./components/film-list";
+import "./components/film-form";
 
 const state = {
   films: [
